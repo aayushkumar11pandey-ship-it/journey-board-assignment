@@ -1,0 +1,158 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+}
+
+
+.top-bar {
+    height: 50px;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.icons span {
+    width: 8px;
+    height: 8px;
+    background: #2563eb;
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 6px;
+}
+
+
+.container {
+    display: flex;
+    height: calc(100vh - 50px);
+}
+
+.journey-board {
+    width: 280px;
+    background: #fff;
+    border-right: 1px solid #e5e7eb;
+    padding: 20px;
+}
+
+.journey-board h2 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.journey-board ul {
+    list-style: none;
+}
+
+.journey-board li {
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.journey-board li.active,
+.journey-board li:hover {
+    background: #e0e7ff;
+    font-weight: 600;
+}
+
+
+.content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+#taskTitle {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+
+.asset-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(360px, 1fr));
+    gap: 30px;
+}
+
+
+.asset {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+
+.asset-header {
+    background: #0f172a;
+    color: #fff;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+.asset.open .arrow {
+    transform: rotate(180deg);
+}
+
+
+.asset-description {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 16px;
+    transition: all 0.35s ease;
+}
+
+.asset.open .asset-description {
+    max-height: 500px;
+    padding: 16px;
+}
+
+
+video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.floating {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+.fab {
+    width: 44px;
+    height: 44px;
+    background: #2563eb;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
